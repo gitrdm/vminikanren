@@ -1,0 +1,50 @@
+# V language / general
+# Build artifacts
+v.exe
+v.c
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+.vmodules/
+
+# C cache / temporary
+caches/
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test binaries
+*_test
+
+# Generated files
+**/gen/
+**/build/
+
+# OS files
+ehthumbs.db
+Icon?
+
+# Editor swap files
+*~
+*.swp
+*.swo
+
+# Manifests/locks (if added later)
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Coverage
+coverage/
+*.lcov
